@@ -33,5 +33,6 @@ The movement tests covered 16,032 observations, including 719 moves of at least 
 The scripts use local monthly Parquet files from the [Binance public data archive](https://github.com/binance/binance-public-data). Supply 1-minute futures files under `data/raw/SOLUSDT/` named `SOLUSDT_1m_YYYY-MM.parquet`. The spot downloader writes to `data/raw/spot/SOLUSDT/` and reuses validated monthly files. The virtual environment and raw candle files are local.
 
 - [Project status and experiment history](PROJECT_STATUS.md)
-- [Directional evaluation protocol](DIRECTION_EVALUATION.md) and [final scores](reports/direction_2026_scores.csv)
-- [Movement evaluation protocol](MOVEMENT_EVALUATION.md) and [final scores](reports/movement_2026_scores.csv)
+- [Directional evaluation protocol](DIRECTION_EVALUATION.md)
+- [Movement evaluation protocol](MOVEMENT_EVALUATION.md)
+- [Download the source code, notebooks, and score reports](project-moneyball-source.zip)
